@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <form action="post">
+        <header>
+            <h1>Student Registration Form</h1>
+            <h2>(Application for admission-IIIT Kota)</h2>
+             
+        </header>
+        <hr>
+        <main>
+            <p>Please fill in your details below:</p>
+            <label for="student">Enter name of the Student:</label>
+            <input type="text" id="student" name="student name" placeholder="Enter name of the student">
+            <br><br>
+            <label for="email">EMail Id:</label>
+            <input type="email" id="email" name="emailid" placeholder="Enter your EMail Id">
+            <br><br>
+            <label for="phone">Enter your Phone Number:</label>
+            <input type="tel" id="phone" name="phone number" placeholder="Enter your Phone Number">
+            <br><br>
+             
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <br><br>
+            <label for="dob">Enter Date Of Birth</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+            <label for="course" >Select a course:</label>
+            <select id="course" name="course">
+                <option value="">--select a course--</option>
+                <option value="btech">BTech</option>
+                <option value="bcom">BCom</option>
+                <option value="bsc">Bsc</option>
+                <option value="bba">BBA</option>
+
+            </select>
+            <br><br>
+            <label for="branch">Select a branch:</label>
+            <select id="branch" name="branch">
+                <option value="">--Select a branch:</option>
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="ECE">Electronics and Communication Engineering</option>
+                <option value="EEE">Electronics and Electrical Engineering</option>
+                <option value="Mech">Mechanical Engineering</option>   
+            </select>            
+            <br><br>
+            <label for="year">Year of studying:</label>
+            <select id="year" name="year of study">
+                <option value="">--select a year--</option>
+                <option value="1">First year</option>
+                <option value="2">Second year</option>
+                <option value="3">Third year</option>
+                <option value="4">Fourth year</option>           
+            </select>
+            <br><br>
+            <h3>Select your intrests here-></h3>
+            <input type="checkbox" id="coding" name="intrests" value="coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="dancing/singing" name="intrests" value="dancing/singing">
+            <label for="dancing/singing">Dancing/Singing</label>
+            <input type="checkbox" id="sports" name="intrests" value="sports">
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="reading" name="intrests" value="reading">
+            <label for="reading">Reading</label>
+            <br><br>
+            <label for="address">Enter your Address here:</label>
+            <br>
+            <textarea id="address" name="address" rows="5" columns="200"></textarea>
+            <br><br>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I agree that all the above information is correct</label>
+            <br><br>
+            <button type="submit">Submit form</button>
+            <button type="reset">Reset form</button>
+
+        </main>
+
+        <footer>
+            <p>2026 Administrationn|ALL Rights Reserved</p>
+        </footer>
+             
+    </form>
+
+    
+</body>
+</html>
